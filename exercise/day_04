@@ -1,0 +1,29 @@
+# ==========================================
+# DAY 4 - EXERCISES: NUMBERS AND COMPARISONS
+# ==========================================
+
+# Q1. Print the type of 25, 25.0 and 2 + 5j.
+
+# Q2. Calculate the normal division and floor division of 29 by 4.
+
+# Q3. Find the last digit of the number 7386.
+
+# Q4. Calculate the area of a triangle with base 10 and height 7.
+
+# Q5. Find the weight of a 60 kg object using gravity 9.81.
+
+# Q6. Calculate 2 to the power 10 and check whether it is greater than 1000.
+
+# Q7. Add the complex numbers 2 + 3j and 4 - 1j.
+
+# Q8. Check whether the length of "python" is equal to the length of "dragon".
+
+# Q9. Find the slope between the points (2, 3) and (6, 11).
+
+# Q10. Convert 10000 seconds into hours, minutes and seconds.
+
+
+# HINTS
+# Q3: The modulus operator with 10 gives the last digit.
+# Q9: slope = (y2 - y1) / (x2 - x1)
+# Q10: One hour is 3600 seconds. Use // and % step by step.
