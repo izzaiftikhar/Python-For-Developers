@@ -1,0 +1,36 @@
+Day 1 - Python Basics
+
+Python is a high-level programming language known for its simple, readable syntax. A program is a list of instructions that Python runs from top to bottom.
+
+1. The print() function
+
+print() displays output on the screen. Text must be written inside quotes, while numbers can be written without them.
+
+python
+print("Hello, World!")   # Hello, World!
+print(25)                # 25
+2. Variables
+
+A variable is a name that refers to a stored value. The = sign assigns the value on the right to the name on the left.
+
+python
+name = "Izza"
+age = 20
+print(name, age)         # Izza 20
+3. Data types
+
+Every value has a type that decides what you can do with it. The basic types are str (text), int (whole number), float (decimal) and bool (True or False).
+
+python
+height = 5.4             # float
+is_learning = True       # bool
+4. Arithmetic and len()
+
+Python calculates with +, -, * and /. len() counts the characters in a string, including spaces.
+
+python
+print(10 * 3)            # 30
+print(len("Hi there"))   # 8
+
+Common mistake: forgetting quotes around text makes Python treat it as a variable name.
+Key points: print shows output, variables store values, and every value has a type.
