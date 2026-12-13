@@ -1,0 +1,28 @@
+# ==========================================
+# DAY 9 - EXERCISES: SETS
+# ==========================================
+
+# Q1. Create a set of five programming languages and print its length.
+
+# Q2. Add one language, then add three more in a single step.
+
+# Q3. Remove a language using discard().
+
+# Q4. Create a set from [1, 2, 2, 3, 4, 4, 5] and print it.
+
+# Q5. Find the union of two sets of student names.
+
+# Q6. Find the students present in both sets.
+
+# Q7. Find the students who are only in the first set.
+
+# Q8. Check whether {2, 4} is a subset of {1, 2, 3, 4}.
+
+# Q9. Find the items that belong to only one of two sets.
+
+# Q10. Count the unique words in "code learn code build learn grow".
+
+
+# HINTS
+# Q9: Look at symmetric_difference().
+# Q10: split() the sentence, then turn the list into a set.
