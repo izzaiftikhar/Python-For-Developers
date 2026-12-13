@@ -1,4 +1,4 @@
-# Python Lecture Notes - Days 1 to 18
+# Python Lecture Notes - Days 1 to 30
 
 Beginner-friendly notes written from my daily Python practice.
 Each day explains the main ideas with short, simple examples.
