@@ -1,1 +1,31 @@
+# Day 16 - Python Errors
 
+A beginner-friendly Python practice project focused on understanding and handling common errors.
+
+## Topics Covered
+
+- `SyntaxError`, `NameError`, and `IndexError`
+- `KeyError`, `TypeError`, and `ValueError`
+- `ImportError`, `ModuleNotFoundError`, and `AttributeError`
+- `ZeroDivisionError`
+- Handling exceptions with `try` and `except`
+- Using `else` and `finally`
+- Practice exercises: safe division, conversion, and data access
+
+## Technologies Used
+
+- Python 3
+
+## How to Run
+
+```bash
+python day16.py
+```
+
+## Learning Outcome
+
+Practiced identifying why errors happen and handling them so a program doesn't crash.
+
+---
+
+Built while learning Python.
