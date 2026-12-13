@@ -1,4 +1,4 @@
-# Python Practice Exercises - Days 1 to 18
+# Python Practice Exercises - Days 1 to 30
 
 A collection of beginner-friendly exercises based on my daily Python practice.
 Each day has 10 to 12 problem statements, with hints for a few harder ones.
