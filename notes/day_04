@@ -1,0 +1,41 @@
+Day 4 - Numbers and Comparisons
+
+Python has three number types: integers, floats and complex numbers. Knowing the type helps you predict the result of a calculation.
+
+1. Integers and floats
+
+An int has no decimal point, while a float does. Mixing them in a calculation produces a float.
+
+python
+print(type(10))          # <class 'int'>
+print(type(3.14))        # <class 'float'>
+print(10 + 2.5)          # 12.5
+  
+2. Complex numbers
+
+A complex number has a real part and an imaginary part written with j.
+
+python
+a = 1 + 1j
+b = 1 - 1j
+print(a * b)             # (2+0j)
+  
+3. Useful operations
+
+% can extract the last digit of a number, and // can remove it.
+
+python
+number = 7386
+print(number % 10)       # 6
+print(number // 10)      # 738
+      
+4. Comparing lengths
+
+len() returns an integer, so two lengths can be compared like any numbers.
+
+python
+print(len("mango") < len("banana"))    # True
+print(len("Python") > len("Java"))     # True
+
+Common mistake: expecting 10 / 5 to give 2; it gives 2.0.
+Key points: check types with type() and remember that / returns a float.
