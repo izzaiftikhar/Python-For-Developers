@@ -1,0 +1,29 @@
+# ==========================================
+# DAY 15 - EXERCISES: HIGHER-ORDER FUNCTIONS
+# ==========================================
+
+# Q1. Pass a function and a number to another function and return the result.
+
+# Q2. Use map() to convert a list of prices into prices with 10 rupees added.
+
+# Q3. Use map() to capitalize a list of names.
+
+# Q4. Use filter() to keep marks of 50 or above.
+
+# Q5. Use filter() to keep words that start with "a".
+
+# Q6. Use reduce() to find the sum of a list.
+
+# Q7. Use reduce() to find the largest number in a list.
+
+# Q8. Write a closure that adds a fixed tax amount to any price.
+
+# Q9. Write a counter closure that goes up by 5 on every call.
+
+# Q10. Write a decorator that prints "Start" before and "End" after a function.
+
+
+# HINTS
+# Q7: Compare two values at a time and return the bigger one.
+# Q9: Use nonlocal to change the outer variable.
+# Q10: Call the original function between the two prints inside wrapper().
