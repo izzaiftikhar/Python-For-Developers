@@ -1,0 +1,28 @@
+# ==========================================
+# DAY 12 - EXERCISES: LOOPS
+# ==========================================
+
+# Q1. Print the multiplication table of a number entered by the user.
+
+# Q2. Use a while loop to count the digits of 987654.
+
+# Q3. Find the factorial of 6 using a loop.
+
+# Q4. Count the vowels in a sentence.
+
+# Q5. Print numbers from 1 to 30, skipping multiples of 3.
+
+# Q6. Keep asking for a number until the user enters 0, then print the total.
+
+# Q7. Print an inverted star triangle with 5 rows.
+
+# Q8. Reverse the string "Python" using a loop.
+
+# Q9. Check whether a number is prime.
+
+# Q10. Print the first 10 numbers of the Fibonacci series.
+
+
+# HINTS
+# Q9: Try dividing by numbers from 2 upward. for...else helps here.
+# Q10: Each new number is the sum of the previous two.
