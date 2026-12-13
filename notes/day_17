@@ -1,0 +1,50 @@
+Day 17 - Exception Handling and Unpacking
+
+Exception handling keeps a program running when something goes wrong. Unpacking spreads the items of a collection into variables or arguments.
+
+1. try, except, else, finally
+
+else runs when there is no error, and finally always runs.
+
+python
+try:
+    result = 10 / 2
+except ZeroDivisionError:
+    print("Cannot divide by zero")
+else:
+    print(result)                 # 5.0
+finally:
+    print("Finished")             # Finished
+      
+2. Reading the error
+
+as e stores the error object so its message can be shown.
+
+python
+try:
+    int("x")
+except ValueError as e:
+    print("Error:", e)
+      
+3. Unpacking with * and **
+
+* unpacks lists and tuples, while ** unpacks dictionaries into keyword arguments.
+
+python
+def add(a, b):
+    return a + b
+
+print(add(*[1, 2]))               # 3
+print(add(**{"a": 4, "b": 5}))    # 9
+      
+4. enumerate() and zip()
+
+enumerate gives index and item. zip pairs items from several collections.
+
+python
+for i, name in enumerate(["Ali", "Amna"], start=1):
+    print(i, name)
+print(list(zip(["a", "b"], [1, 2])))   # [('a', 1), ('b', 2)]
+
+Common mistake: using a bare except: that hides the real problem.
+Key points: catch specific errors whenever possible.
