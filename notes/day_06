@@ -1,0 +1,41 @@
+Day 6 - Dictionaries
+
+A dictionary stores information as key and value pairs. It is useful when each value needs a meaningful label.
+
+1. Creating and accessing
+
+Use curly braces, and read a value using its key.
+
+python
+person = {"name": "Ali", "age": 19}
+print(person["name"])            # Ali
+print(len(person))               # 2
+  
+2. Safe access with get()
+
+Square brackets raise a KeyError for a missing key. get() returns None, or a default that you choose.
+
+python
+print(person.get("city"))              # None
+print(person.get("city", "Unknown"))   # Unknown
+  
+3. Adding, changing and removing
+
+Assigning to a new key adds it, and assigning to an old key updates it. pop() removes a chosen key, while popitem() removes the last pair.
+
+python
+person["city"] = "Lahore"
+person["age"] = 20
+person.pop("name")
+print(person)                    # {'age': 20, 'city': 'Lahore'}
+
+4. Keys, values and items
+
+These methods give views of the dictionary, which list() can convert.
+
+python
+print(list(person.keys()))       # ['age', 'city']
+print(list(person.items()))      # [('age', 20), ('city', 'Lahore')]
+
+Common mistake: thinking copy = person makes a copy; use person.copy().
+Key points: keys are unique, case-sensitive labels for values.
