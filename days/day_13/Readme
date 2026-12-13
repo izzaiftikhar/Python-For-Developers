@@ -1,1 +1,31 @@
+# Day 13 - Functions
 
+A beginner-friendly Python practice project focused on writing reusable blocks of code.
+
+## Topics Covered
+
+- Creating and calling functions with `def`
+- Parameters and arguments
+- Returning strings, numbers, booleans, and lists
+- Default parameters and keyword arguments
+- Arbitrary arguments with `*args`
+- Passing a function to another function
+- Practice exercises: seasons, slope, averages, and user input
+
+## Technologies Used
+
+- Python 3
+
+## How to Run
+
+```bash
+python day13.py
+```
+
+## Learning Outcome
+
+Practiced organizing code into reusable functions, passing data into them, and returning results.
+
+---
+
+Built while learning Python.
