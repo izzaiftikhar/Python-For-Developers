@@ -1,0 +1,28 @@
+# ==========================================
+# DAY 17 - EXERCISES: EXCEPTION HANDLING AND UNPACKING
+# ==========================================
+
+# Q1. Catch an error with "as e" and print its message.
+
+# Q2. Use finally to print "Done" after a division.
+
+# Q3. Pass a list of three numbers to a three-parameter function using *.
+
+# Q4. Pass a dictionary to a function using **.
+
+# Q5. Unpack a list into first, second and the rest.
+
+# Q6. Merge two lists using *.
+
+# Q7. Print a list of tasks with numbering that starts at 1.
+
+# Q8. Pair a list of products with a list of prices and print each pair.
+
+# Q9. Merge two dictionaries using ** and print the result.
+
+# Q10. Use zip() and enumerate() together to print rank, name and score.
+
+
+# HINTS
+# Q9: Write {**first, **second}
+# Q10: for i, (name, score) in enumerate(zip(names, scores), start=1):
