@@ -1,0 +1,42 @@
+Day 8 - Tuples
+
+A tuple is an ordered collection that cannot be changed after it is created. Use it for data that should stay fixed, such as coordinates.
+
+1. Creating tuples
+
+Tuples use round brackets. A single item needs a trailing comma.
+
+python
+colors = ("red", "blue", "green")
+single = ("red",)
+print(len(colors), len(single))   # 3 1
+  
+2. Indexing and slicing
+
+These work exactly as they do in lists.
+
+python
+print(colors[0], colors[-1])      # red green
+print(colors[:2])                 # ('red', 'blue')
+  
+3. Unpacking
+
+Each item can be assigned to its own variable in one step.
+
+python
+student = ("Izza", 20, "Python")
+name, age, course = student
+print(name, course)               # Izza Python
+  
+4. Joining and converting
+
++ creates a new tuple. Convert to a list when you need to edit values.
+
+python
+numbers = (1, 2) + (3,)
+items = list(numbers)
+items[0] = 100
+print(tuple(items))               # (100, 2, 3)
+
+Common mistake: trying colors[0] = "pink", which raises a TypeError.
+Key points: tuples are ordered and immutable.
