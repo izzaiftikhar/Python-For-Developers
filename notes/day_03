@@ -1,0 +1,40 @@
+Day 3 - Booleans, Comparison and Membership
+
+A Boolean is a value that is either True or False. Programs use Booleans to answer yes or no questions and make decisions.
+
+1. Boolean variables
+
+Names such as is_adult or has_ticket make the meaning obvious.
+
+python
+is_learning = True
+is_sleeping = False
+print(is_learning, is_sleeping)   # True False
+  
+2. Comparison operators
+
+== checks equality and != checks inequality. >, <, >= and <= compare size. Each comparison returns a Boolean.
+
+python
+print(5 == 3)            # False
+print(5 != 3)            # True
+print(5 >= 5)            # True
+  
+3. Comparing strings
+
+String comparison is case-sensitive, so capital and small letters differ.
+
+python
+print("Python" == "python")           # False
+print("Python".lower() == "python")   # True
+  
+4. Membership operators
+
+in checks whether a value exists inside a string or collection. not in checks that it does not exist.
+
+python
+print("A" in "Ayesha")            # True
+print("Java" not in "Python")     # True
+
+Common mistake: using = (assignment) where == (comparison) is needed.
+Key points: comparisons and membership tests always give True or False.
