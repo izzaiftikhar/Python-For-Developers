@@ -9,6 +9,7 @@ print() displays output on the screen. Text must be written inside quotes, while
 python
 print("Hello, World!")   # Hello, World!
 print(25)                # 25
+
 2. Variables
 
 A variable is a name that refers to a stored value. The = sign assigns the value on the right to the name on the left.
@@ -17,6 +18,7 @@ python
 name = "Izza"
 age = 20
 print(name, age)         # Izza 20
+
 3. Data types
 
 Every value has a type that decides what you can do with it. The basic types are str (text), int (whole number), float (decimal) and bool (True or False).
@@ -24,6 +26,7 @@ Every value has a type that decides what you can do with it. The basic types are
 python
 height = 5.4             # float
 is_learning = True       # bool
+
 4. Arithmetic and len()
 
 Python calculates with +, -, * and /. len() counts the characters in a string, including spaces.
