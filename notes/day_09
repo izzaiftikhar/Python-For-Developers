@@ -1,0 +1,43 @@
+Day 9 - Sets
+
+A set is an unordered collection of unique items. It is ideal for removing duplicates and comparing groups.
+
+1. Creating sets
+
+Use curly braces for values, and set() for an empty set because {} is a dictionary.
+
+python
+numbers = {1, 2, 2, 3}
+empty = set()
+print(numbers)                    # {1, 2, 3}
+
+2. Changing a set
+
+add() inserts one item and update() inserts many. remove() raises an error for a missing item, but discard() does not.
+
+python
+numbers.add(4)
+numbers.update([5, 6])
+numbers.discard(10)
+  
+3. Set operations
+
+Union combines, intersection finds shared items and difference subtracts.
+
+python
+a, b = {1, 2, 3}, {3, 4}
+print(a | b)                      # {1, 2, 3, 4}
+print(a & b)                      # {3}
+print(a - b)                      # {1, 2}
+print(a ^ b)                      # {1, 2, 4}
+
+4. Relationships
+
+These methods check how two sets are connected.
+
+python
+print({1, 2}.issubset(a))         # True
+print(a.isdisjoint({8, 9}))       # True
+
+Common mistake: using numbers[0]; sets have no indexes.
+Key points: sets store unique values and have no fixed order.
