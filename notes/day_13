@@ -1,0 +1,47 @@
+Day 13 - Functions
+
+A function is a named, reusable block of code that performs one task. Functions reduce repetition and make programs easier to test.
+
+1. Defining and calling
+
+Use def to create a function and write its name with brackets to run it.
+
+python
+def welcome():
+    print("Welcome")
+
+welcome()                         # Welcome
+  
+2. Parameters and return
+
+Parameters receive values, and return sends a result back.
+
+python
+def area(radius):
+    return 3.14 * radius * radius
+
+print(area(5))                    # 78.5
+      
+3. Default and keyword arguments
+
+A default is used when no value is passed. Keyword arguments name the parameter, so order does not matter.
+
+python
+def greet(name="Ali", message="Hi"):
+    return message + " " + name
+
+print(greet())                              # Hi Ali
+print(greet(message="Hello", name="Izza"))  # Hello Izza
+
+4. *args and **kwargs
+
+*args collects positional values as a tuple. **kwargs collects named values as a dictionary.
+
+python
+def show(*args, **kwargs):
+    print(args, kwargs)
+
+show(1, 2, city="Lahore")         # (1, 2) {'city': 'Lahore'}
+
+Common mistake: printing inside a function when the caller needs a returned value.
+Key points: one function should do one clear job.
