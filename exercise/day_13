@@ -1,0 +1,29 @@
+# ==========================================
+# DAY 13 - EXERCISES: FUNCTIONS
+# ==========================================
+
+# Q1. Write a function that greets a person by name.
+
+# Q2. Write a function that returns the cube of a number.
+
+# Q3. Write a function that converts Celsius to Fahrenheit.
+
+# Q4. Write a function with a default parameter for a country name.
+
+# Q5. Write a function that returns the largest number in a list without max().
+
+# Q6. Write a function that multiplies any count of numbers.
+
+# Q7. Write a function that prints every detail passed as keyword arguments.
+
+# Q8. Write a function that counts the vowels in a string.
+
+# Q9. Write a function that checks whether a word is a palindrome.
+
+# Q10. Write a function that returns the unique items of a list in their original order.
+
+
+# HINTS
+# Q6: Use *args and start the result at 1, not 0.
+# Q9: Compare the word with word[::-1].
+# Q10: Add an item to a new list only if it is not already there.
