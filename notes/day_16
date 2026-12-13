@@ -1,0 +1,50 @@
+Day 16 - Python Errors
+
+An error message tells you what went wrong and on which line. Read the last line of the message first.
+
+1. Syntax and name errors
+
+SyntaxError means the grammar is wrong, so the program does not start. NameError means a name has not been defined.
+
+python
+# print("Hi"        -> SyntaxError
+# print(score)      -> NameError
+        
+2. Lookup errors
+
+IndexError is a missing list position and KeyError is a missing dictionary key.
+
+python
+# [1, 2][5]         -> IndexError
+# {"a": 1}["b"]     -> KeyError
+        
+3. Type and value errors
+
+TypeError uses the wrong type. ValueError has the right type but a bad value. ZeroDivisionError happens when dividing by zero.
+
+python
+# 5 + "5"           -> TypeError
+# int("abc")        -> ValueError
+# 10 / 0            -> ZeroDivisionError
+        
+4. Import and attribute errors
+
+These appear when a module, imported name or method cannot be found.
+
+python
+# import maths              -> ModuleNotFoundError
+# from math import square   -> ImportError
+# "hi".shout()              -> AttributeError
+        
+5. Handling an error
+
+try holds risky code and except responds to the problem.
+
+python
+try:
+    int("abc")
+except ValueError:
+    print("Enter a valid number")   # Enter a valid number
+
+Common mistake: ignoring the line number shown in the message.
+Key points: the error name is your first clue to the fix.
