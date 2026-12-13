@@ -1,0 +1,58 @@
+Day 15 - Higher-Order Functions
+
+A higher-order function takes a function as input or returns one. This works because functions in Python are values.
+
+1. map(), filter() and reduce()
+
+map transforms each item, filter keeps matches and reduce combines them all.
+
+python
+from functools import reduce
+nums = [1, 2, 3, 4]
+print(list(map(lambda x: x * 2, nums)))          # [2, 4, 6, 8]
+print(list(filter(lambda x: x % 2 == 0, nums)))  # [2, 4]
+print(reduce(lambda a, b: a + b, nums))          # 10
+  
+2. Closures
+
+A closure is an inner function that remembers variables from the outer function. nonlocal allows it to change them.
+
+python
+def counter():
+    count = 0
+    def increase():
+        nonlocal count
+        count += 1
+        return count
+    return increase
+
+c = counter()
+print(c(), c())                   # 1 2
+          
+3. Decorators
+
+A decorator wraps a function to add behaviour without editing its code.
+
+python
+def loud(func):
+    def wrapper():
+        return func().upper()
+    return wrapper
+
+@loud
+def hello():
+    return "hello"
+
+print(hello())                    # HELLO
+      
+4. Sorting with a key
+
+The key function decides what is compared.
+
+python
+words = ["banana", "kiwi"]
+words.sort(key=len)
+print(words)                      # ['kiwi', 'banana']
+
+Common mistake: writing loud(func()) instead of passing the function itself.
+Key points: pass functions by name, without brackets.
