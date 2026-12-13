@@ -1,1 +1,31 @@
+# Day 15 - Higher-Order Functions
 
+A beginner-friendly Python practice project focused on using functions as values.
+
+## Topics Covered
+
+- Passing functions as arguments and returning them
+- Closures and the `nonlocal` keyword
+- Decorators, including multiple decorators and parameters
+- Transforming data with `map()`
+- Selecting data with `filter()`
+- Combining values with `reduce()`
+- Sorting with `sort()` and a custom key
+
+## Technologies Used
+
+- Python 3
+
+## How to Run
+
+```bash
+python day15.py
+```
+
+## Learning Outcome
+
+Practiced writing flexible, reusable code with higher-order functions, closures, and decorators.
+
+---
+
+Built while learning Python.
