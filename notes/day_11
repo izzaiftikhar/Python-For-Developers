@@ -1,0 +1,41 @@
+Day 11 - Lists, Tuples and Sets
+
+These three collections store many values, but each has a different purpose. Choosing the right one makes code clearer.
+
+1. Comparing the three
+
+A list is ordered and changeable. A tuple is ordered and fixed. A set is unordered and keeps only unique items.
+
+python
+my_list = [1, 2, 2]
+my_tuple = (1, 2, 2)
+my_set = {1, 2, 2}
+print(len(my_list), len(my_tuple), len(my_set))   # 3 3 2
+  
+2. Removing duplicates
+
+Convert to a set, then use sorted() to get an ordered list back.
+
+python
+rolls = [3, 1, 3, 2]
+print(sorted(set(rolls)))         # [1, 2, 3]
+  
+3. Summarising numbers
+
+Built-in functions work on all three collections.
+
+python
+prices = (50, 20, 80)
+print(min(prices), max(prices))   # 20 80
+print(sum(prices) / len(prices))  # 50.0
+  
+4. Unique words
+
+split() turns a sentence into a list, and a set removes repeated words.
+
+python
+words = "learn code learn".split()
+print(len(words), len(set(words)))   # 3 2
+
+Common mistake: expecting a set to keep the original order.
+Key points: list to edit, tuple to protect, set to make unique.
