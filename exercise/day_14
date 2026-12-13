@@ -1,0 +1,28 @@
+# ==========================================
+# DAY 14 - EXERCISES: COMPREHENSIONS AND LAMBDA
+# ==========================================
+
+# Q1. Create a list of numbers from 1 to 20 using a comprehension.
+
+# Q2. Create the squares of all even numbers from 1 to 15.
+
+# Q3. Keep only the words longer than 4 letters from a list.
+
+# Q4. Take the first letter of every word in a list.
+
+# Q5. Label numbers from 1 to 10 as "even" or "odd".
+
+# Q6. Write a lambda that adds 15 to a number.
+
+# Q7. Write a lambda that returns the larger of two numbers.
+
+# Q8. Flatten [[1, 2], [3, 4], [5]] using a comprehension.
+
+# Q9. Create a list of all numbers from 1 to 100 divisible by both 4 and 6.
+
+# Q10. Sort a list of (name, age) tuples by age using a lambda.
+
+
+# HINTS
+# Q5: Put if ... else before the for part.
+# Q10: Use sorted() with key=lambda item: item[1]
