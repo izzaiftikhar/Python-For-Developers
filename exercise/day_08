@@ -1,0 +1,28 @@
+# ==========================================
+# DAY 8 - EXERCISES: TUPLES
+# ==========================================
+
+# Q1. Create a tuple of five colours and print its length.
+
+# Q2. Print the first and last colour using indexing.
+
+# Q3. Slice the middle three colours.
+
+# Q4. Check whether "blue" is in the tuple.
+
+# Q5. Join a tuple of fruits with a tuple of vegetables.
+
+# Q6. Count how many times 5 appears in (5, 2, 5, 8, 5).
+
+# Q7. Unpack a tuple holding name, age and city into three variables.
+
+# Q8. Change one item of a tuple by converting it to a list and back.
+
+# Q9. Unpack (90, 80, 70, 60, 50) into first, last and all the middle values.
+
+# Q10. Find the middle item or items of a tuple with six values.
+
+
+# HINTS
+# Q9: A starred variable collects the values in between.
+# Q10: Slice from len(t) // 2 - 1 up to len(t) // 2 + 1.
