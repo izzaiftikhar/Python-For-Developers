@@ -1,1 +1,31 @@
+# Day 17 - Exception Handling and Unpacking
 
+A beginner-friendly Python practice project focused on handling errors and working with packed data.
+
+## Topics Covered
+
+- `try`, `except`, `else`, and `finally`
+- Catching specific errors and storing them with `as e`
+- Unpacking lists and dictionaries with `*` and `**`
+- Accepting flexible arguments with `*args` and `**kwargs`
+- Combining lists using the spread operator
+- Looping with indexes using `enumerate()`
+- Pairing data using `zip()`
+
+## Technologies Used
+
+- Python 3
+
+## How to Run
+
+```bash
+python day17.py
+```
+
+## Learning Outcome
+
+Practiced writing safer programs and handling collections of data more cleanly.
+
+---
+
+Built while learning Python.
