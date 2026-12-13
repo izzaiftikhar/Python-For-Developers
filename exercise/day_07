@@ -1,0 +1,29 @@
+# ==========================================
+# DAY 7 - EXERCISES: LISTS
+# ==========================================
+
+# Q1. Create a list of five cities and print its length.
+
+# Q2. Print the first, middle and last city.
+
+# Q3. Add one city at the end and another at position 2.
+
+# Q4. Replace the second city with a new one.
+
+# Q5. Remove a city by name and another by index.
+
+# Q6. Slice the first three and last two items of a list of numbers.
+
+# Q7. Sort a list of marks in descending order without changing the original.
+
+# Q8. Join two lists and count how many times one value appears.
+
+# Q9. Find the second largest number in [12, 45, 7, 89, 33].
+
+# Q10. Find the median of [9, 3, 7, 1, 8, 4].
+
+
+# HINTS
+# Q7: sorted() returns a new list and accepts reverse=True.
+# Q9: Sort the list first, then look near the end.
+# Q10: With an even count, average the two middle values.
