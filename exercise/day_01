@@ -1,1 +1,34 @@
+# ==========================================
+# DAY 1 - EXERCISES
+# ==========================================
 
+# Q1. Print your name, your city, and your favourite subject on separate lines.
+
+# Q2. Print any three numbers without using quotation marks.
+
+# Q3. Print the sum, difference, product, and quotient of 48 and 6.
+
+# Q4. Create variables for your first name, age, and height, then print them.
+
+# Q5. Create one variable each of type str, int, float, and bool, then print their values.
+
+# Q6. Store two numbers in variables and print their total with a suitable message.
+
+# Q7. Store your first and last name in separate variables and print them on one line.
+
+# Q8. Find and print the number of characters in your full name, including the space.
+
+# Q9. Check whether your first name is longer than your last name and print the result.
+
+# Q10. Calculate the area and circumference of a circle with radius 7.
+
+# Q11. Calculate the area and perimeter of a rectangle with length 12 and width 5.
+
+# Q12. A notebook costs 80 rupees and a pen costs 25 rupees. Find the total cost of 3 notebooks and 4 pens.
+
+
+# ==========================================
+# HINTS
+# ==========================================
+# Q10: Area = pi * r * r, circumference = 2 * pi * r (pi = 3.14).
+# Q12: Find the notebook total and pen total first, then add them.
