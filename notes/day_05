@@ -1,0 +1,39 @@
+Day 5 - Strings and String Methods
+
+A string is a sequence of characters written inside quotes. Strings are immutable, so methods return new values instead of changing the original.
+
+1. Joining and formatting
+
+The + operator joins strings, and format() fills {} placeholders with values.
+
+python
+full = "Izza" + " " + "Ali"
+print(full)                              # Izza Ali
+print("I am {} years old".format(19))    # I am 19 years old
+  
+2. Indexing
+
+Each character has a position that starts at 0. Negative positions count from the end, so -1 is the last character.
+
+python
+word = "Python"
+print(word[0], word[-1])                 # P n
+  
+3. Changing case and checking text
+
+upper() and lower() change case. startswith() and endswith() return a Boolean.
+
+python
+print("Python".upper())                  # PYTHON
+print("Python".startswith("Py"))         # True
+  
+4. Searching and validating
+
+index() finds the first position and rindex() finds the last. isdecimal() and isidentifier() test what a string contains.
+
+python
+print("banana".index("a"), "banana".rindex("a"))   # 1 5
+print("123".isdecimal(), "my_var".isidentifier())  # True True
+
+Common mistake: calling index() for text that is missing raises a ValueError.
+Key points: positions start at 0 and string methods do not edit the original.
