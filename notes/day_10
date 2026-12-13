@@ -1,0 +1,47 @@
+Day 10 - Conditionals
+
+Conditionals let a program choose which code to run. Indentation shows which lines belong to each condition.
+
+1. if and else
+
+The if block runs when the condition is True, otherwise else runs.
+
+python
+age = 16
+if age >= 18:
+    print("Can drive")
+else:
+    print("Wait", 18 - age, "years")   # Wait 2 years
+  
+2. elif
+
+elif checks more conditions in order, and only the first match runs.
+
+python
+marks = 82
+if marks >= 90:
+    print("A++")
+elif marks >= 80:
+    print("A")                         # A
+else:
+    print("B or lower")
+  
+3. Logical operators
+
+and needs both conditions, or needs one and not reverses a result.
+
+python
+n = 15
+print(n % 3 == 0 and n % 5 == 0)       # True
+print(not n > 10)                      # False
+  
+4. Short form and input
+
+A conditional expression fits a simple choice on one line. input() returns text, so convert it with int() for numbers.
+
+python
+n = int("7")
+print("Even" if n % 2 == 0 else "Odd")   # Odd
+
+Common mistake: forgetting the colon or the indentation.
+Key points: order your conditions from the most specific to the most general.
