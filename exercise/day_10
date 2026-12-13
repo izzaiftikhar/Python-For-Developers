@@ -1,0 +1,28 @@
+# ==========================================
+# DAY 10 - EXERCISES: CONDITIONALS
+# ==========================================
+
+# Q1. Ask for a number and print whether it is positive, negative or zero.
+
+# Q2. Ask for an age and check whether the person can vote at 18.
+
+# Q3. Check whether a number is divisible by both 3 and 5.
+
+# Q4. Ask for two numbers and print the larger one.
+
+# Q5. Ask for marks and print a grade from A to F.
+
+# Q6. Ask for a day name and print whether it is a weekday or weekend.
+
+# Q7. Check a username and password and print a login message.
+
+# Q8. Ask for a character and print whether it is a vowel or a consonant.
+
+# Q9. Find the largest of three numbers without using max().
+
+# Q10. Ask for a year and check whether it is a leap year.
+
+
+# HINTS
+# Q9: Compare one number with both others using and.
+# Q10: Divisible by 4 and not by 100, or divisible by 400.
