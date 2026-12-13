@@ -1,1 +1,28 @@
+# ==========================================
+# DAY 2 - EXERCISES: VARIABLES AND OPERATORS
+# ==========================================
 
+# Q1. Store your age in a variable, increase it by 5, and print the new value.
+
+# Q2. Assign 15, 25 and 35 to three variables in one line and print their sum.
+
+# Q3. Store two numbers and print their sum, difference, product and quotient.
+
+# Q4. Find the remainder and floor division when 47 is divided by 6.
+
+# Q5. Calculate the square and cube of 9 using the exponent operator.
+
+# Q6. One book costs 350 rupees. Find the total price of 7 books.
+
+# Q7. Calculate the average of five test scores stored in variables.
+
+# Q8. A bill of 2400 rupees is shared equally by 6 friends. Find each share.
+
+# Q9. Swap the values of two variables and print them before and after.
+
+# Q10. Convert 500 minutes into hours and remaining minutes.
+
+
+# HINTS
+# Q9: Python can swap in one line: a, b = b, a
+# Q10: Use // for hours and % for the minutes left over.
