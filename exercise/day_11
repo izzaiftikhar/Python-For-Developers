@@ -1,0 +1,29 @@
+# ==========================================
+# DAY 11 - EXERCISES: LISTS, TUPLES AND SETS
+# ==========================================
+
+# Q1. Remove duplicates from a list of roll numbers and sort the result.
+
+# Q2. Convert a tuple of subjects into a list, add a subject, and convert it back.
+
+# Q3. Find the common hobbies of two friends stored as lists.
+
+# Q4. Find the sum, minimum, maximum and average of a list of prices.
+
+# Q5. Reverse a list without changing the original.
+
+# Q6. Split a list of eight names into two equal halves.
+
+# Q7. Create a tuple of (name, marks) pairs and print the second student's marks.
+
+# Q8. Check which of two sets has more items.
+
+# Q9. Merge two lists and keep only the unique values in sorted order.
+
+# Q10. Swap the first and last items of a list.
+
+
+# HINTS
+# Q3: Convert both lists to sets, then use intersection().
+# Q5: Slicing with a step of -1 creates a reversed copy.
+# Q10: Indexes 0 and -1 can be swapped in one line.
