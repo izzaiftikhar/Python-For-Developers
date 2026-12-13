@@ -1,0 +1,28 @@
+# ==========================================
+# DAY 6 - EXERCISES: DICTIONARIES
+# ==========================================
+
+# Q1. Create a dictionary for a book with title, author and price.
+
+# Q2. Print the title and price of the book using their keys.
+
+# Q3. Use get() to look for a key that does not exist.
+
+# Q4. Add a "year" key and then update the price.
+
+# Q5. Check whether the key "author" exists in the dictionary.
+
+# Q6. Remove one item using pop() and print the dictionary.
+
+# Q7. Print all keys and all values as two separate lists.
+
+# Q8. Make a copy of a dictionary, change the copy, and print both.
+
+# Q9. Create a student dictionary with a list of skills and add one more skill.
+
+# Q10. Create a dictionary containing two student dictionaries and print the second student's city.
+
+
+# HINTS
+# Q9: The value under "skills" is a list, so use append().
+# Q10: Chain two keys: data["student2"]["city"]
