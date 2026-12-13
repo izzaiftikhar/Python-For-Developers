@@ -1,1 +1,32 @@
+# Day 18 - Regular Expressions (Regex)
 
+A beginner-friendly Python practice project focused on finding and working with patterns in text.
+
+## Topics Covered
+
+- `re.match()`, `re.search()`, and `re.findall()`
+- Replacing and splitting text with `re.sub()` and `re.split()`
+- Character sets and symbols such as `\d`, `.`, `^`, `$`, and `|`
+- Quantifiers: `+`, `*`, `?`, and `{}`
+- Validating Python variable names with `re.fullmatch()`
+- Cleaning messy text and extracting words and numbers
+- Counting word frequency with `Counter`
+
+## Technologies Used
+
+- Python 3
+- `re` and `collections` modules
+
+## How to Run
+
+```bash
+python day18.py
+```
+
+## Learning Outcome
+
+Practiced searching, validating, cleaning, and extracting information from text using regular expressions.
+
+---
+
+Built while learning Python.
