@@ -1,0 +1,42 @@
+Day 14 - List Comprehensions and Lambda
+
+A list comprehension builds a list in a single readable line. A lambda is a small function without a name.
+
+1. Basic comprehension
+
+The pattern is [expression for item in iterable].
+
+python
+print([i * i for i in range(5)])          # [0, 1, 4, 9, 16]
+print([w.upper() for w in ["a", "b"]])    # ['A', 'B']
+  
+2. Filtering
+
+An if at the end keeps only the items that pass.
+
+python
+print([i for i in range(10) if i % 2 == 0])   # [0, 2, 4, 6, 8]
+  
+3. Flattening
+
+Write the for clauses in the same order as nested loops.
+
+python
+rows = [[1, 2], [3, 4]]
+print([n for row in rows for n in row])       # [1, 2, 3, 4]
+  
+4. Lambda functions
+
+The pattern is lambda arguments: expression, and the expression is returned.
+
+python
+add = lambda a, b: a + b
+print(add(2, 3))                  # 5
+
+def power(base):
+    return lambda n: base ** n
+
+print(power(2)(3))                # 8
+
+Common mistake: making a comprehension so long that a normal loop is clearer.
+Key points: use these tools for short and simple tasks.
