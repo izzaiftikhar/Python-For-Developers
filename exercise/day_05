@@ -1,0 +1,28 @@
+# ==========================================
+# DAY 5 - EXERCISES: STRINGS
+# ==========================================
+
+# Q1. Join your first name and last name with a space between them.
+
+# Q2. Print the number of characters in the sentence "Python is amazing".
+
+# Q3. Print the first and last character of the word "Developer".
+
+# Q4. Convert "backend development" to uppercase.
+
+# Q5. Check whether "notebook.py" ends with ".py".
+
+# Q6. Use format() to print your name, age and city in one sentence.
+
+# Q7. Find the position of the first and last "o" in "Hello World".
+
+# Q8. Check whether "2026" contains only decimal characters.
+
+# Q9. Check whether "my_value1" and "1value" are valid identifiers.
+
+# Q10. Build initials such as "I.I." from a first name and a last name, in uppercase.
+
+
+# HINTS
+# Q7: index() searches from the left and rindex() from the right.
+# Q10: Take index 0 of each name, then join with "." and use upper().
