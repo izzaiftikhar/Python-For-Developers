@@ -1,0 +1,28 @@
+# ==========================================
+# DAY 3 - EXERCISES: BOOLEANS AND OPERATORS
+# ==========================================
+
+# Q1. Create two Boolean variables about your day and print them with messages.
+
+# Q2. Check whether 45 is equal to 54 and print the result.
+
+# Q3. Store two numbers and check whether the first is greater than the second.
+
+# Q4. Check whether "Python" and "python" are equal.
+
+# Q5. Store a student's marks and save whether they are at least 50 in a variable.
+
+# Q6. Check whether the letter "z" is in your name.
+
+# Q7. Check whether the word "code" is in the sentence "I love to code daily".
+
+# Q8. Check that "Java" is not in the sentence "Python is fun".
+
+# Q9. Store a number and check whether it is even using a comparison.
+
+# Q10. Check whether "python" is in "PYTHON Course" without caring about letter case.
+
+
+# HINTS
+# Q9: An even number leaves a remainder of 0 when divided by 2.
+# Q10: Use .lower() on the sentence before using in.
