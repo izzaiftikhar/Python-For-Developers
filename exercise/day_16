@@ -1,0 +1,28 @@
+# ==========================================
+# DAY 16 - EXERCISES: PYTHON ERRORS
+# ==========================================
+
+# Q1. Fix the line: print("Hello"
+
+# Q2. Write code that causes a NameError, then correct it.
+
+# Q3. Handle an IndexError when reading the 10th item of a short list.
+
+# Q4. Handle a KeyError for a missing student key.
+
+# Q5. Handle a ZeroDivisionError when dividing two numbers.
+
+# Q6. Handle a ValueError when converting "abc" to an integer.
+
+# Q7. Handle a TypeError when adding a string and a number.
+
+# Q8. Use else to print a success message after a valid conversion.
+
+# Q9. Ask for a number repeatedly until the user enters a valid one.
+
+# Q10. Build a calculator that handles invalid input and division by zero.
+
+
+# HINTS
+# Q9: Put try inside a while True loop and break on success.
+# Q10: Use a separate except block for each error type.
