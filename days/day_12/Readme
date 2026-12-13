@@ -1,1 +1,31 @@
+# Day 12 - Loops
 
+A beginner-friendly Python practice project focused on repeating code using loops.
+
+## Topics Covered
+
+- `while` and `for` loops
+- `break`, `continue`, and `pass`
+- Looping through lists, tuples, strings, sets, and dictionaries
+- Generating sequences with `range()`
+- Nested loops and star patterns
+- `for...else` and `while...else`
+- Practice exercises: even/odd numbers, squares, and sums
+
+## Technologies Used
+
+- Python 3
+
+## How to Run
+
+```bash
+python day12.py
+```
+
+## Learning Outcome
+
+Practiced controlling repetition, iterating over collections, and building patterns and calculations with loops.
+
+---
+
+Built while learning Python.
