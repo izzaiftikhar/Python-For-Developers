@@ -1,0 +1,29 @@
+# ==========================================
+# DAY 18 - EXERCISES: REGULAR EXPRESSIONS
+# ==========================================
+
+# Q1. Find all numbers in "Order 45 has 3 items costing 900".
+
+# Q2. Check whether a sentence starts with "Python".
+
+# Q3. Search for the word "code" in a sentence.
+
+# Q4. Replace every "cat" with "dog" in a sentence.
+
+# Q5. Split "red,green;blue yellow" into a list of colours.
+
+# Q6. Find all words that start with a capital letter.
+
+# Q7. Find all words with exactly five letters.
+
+# Q8. Remove every digit from "P4yt7hon".
+
+# Q9. Check whether a phone number has the format 0300-1234567.
+
+# Q10. Extract all email addresses from a paragraph.
+
+
+# HINTS
+# Q5: A character set can hold the comma, semicolon and space.
+# Q9: Use re.fullmatch() with \d{4}-\d{7}
+# Q10: Start with the pattern [\w.-]+@[\w.-]+\.\w+
