@@ -1,1 +1,31 @@
+# Day 14 - List Comprehensions and Lambda
 
+A beginner-friendly Python practice project focused on writing shorter, cleaner code.
+
+## Topics Covered
+
+- Creating lists with list comprehensions
+- Filtering items using `if` conditions
+- Flattening nested lists
+- Writing anonymous functions with `lambda`
+- Returning a lambda from another function
+- Generating squares, cubes, and tuples
+- Practice exercises: slope, y-intercept, and name conversion
+
+## Technologies Used
+
+- Python 3
+
+## How to Run
+
+```bash
+python day14.py
+```
+
+## Learning Outcome
+
+Practiced building and filtering lists in a single expression and using lambda functions for short tasks.
+
+---
+
+Built while learning Python.
