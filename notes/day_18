@@ -1,0 +1,42 @@
+Day 18 - Regular Expressions
+
+A regular expression is a pattern used to search and process text. Python provides it through the built-in re module.
+
+1. Searching functions
+
+match() looks only at the start, search() looks anywhere and findall() returns all matches.
+
+python
+import re
+text = "I love Python"
+print(bool(re.match("Python", text)))    # False
+print(bool(re.search("Python", text)))   # True
+print(re.findall("o", text))             # ['o', 'o']
+  
+2. Replacing and splitting
+
+sub() replaces matches and split() cuts the text at them.
+
+python
+print(re.sub("Python", "Flask", text))   # I love Flask
+print(re.split(r"[,;]", "a,b;c"))        # ['a', 'b', 'c']
+  
+3. Symbols and quantifiers
+
+\d is a digit, . is any character, ^ is the start and $ is the end. + means one or more, * zero or more, ? optional and {n} exactly n times.
+
+python
+print(re.findall(r"\d+", "12 pens, 3 books"))   # ['12', '3']
+print(re.findall(r"\d{4}", "Year 2026"))        # ['2026']
+  
+4. Validation
+
+fullmatch() succeeds only when the whole string fits the pattern.
+
+python
+pattern = r"[A-Za-z_]\w*"
+print(bool(re.fullmatch(pattern, "first_name")))   # True
+print(bool(re.fullmatch(pattern, "1name")))        # False
+
+Common mistake: leaving out the r before patterns that contain backslashes.
+Key points: build patterns in small steps and test each one.
